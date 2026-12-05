@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models & Routes - Santiago E-Scooter Riders</title>
+    <meta name="description" content="Join Santiago E-Scooter Riders! Discover top electric scooter models, safe bike-lane routes in Santiago, Chile, and upcoming community group rides.">
+    <meta name="author" content="Thiago Almeida">
+
+    <meta property="og:title" content="Santiago E-Scooter Riders - Urban Electric Mobility">
+    <meta property="og:description" content="Explore electric scooter reviews, bike-lane routes, and group rides in Santiago, Chile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thiagoalmeida001.github.io/wdd231/images/profile.jpg">
+    <meta property="og:url" content="https://thiagoalmeida001.github.io/wdd231/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/models.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Santiago E-Scooter Riders Logo" width="60" height="60">
+                <span>Santiago E-Scooter Riders</span>
+            </a>
+            <button id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+        <nav>
+            <ul class="navigation" id="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="models.html" class="active">Models &amp; Routes</a></li>
+                <li><a href="join.html">Join the Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Electric Scooter Models &amp; Santiago Routes</h1>
+            <p>Explore our curated catalog of 15 popular urban e-scooters available in Chile. Filter by riding style or click <strong>View Specs</strong> on any model to see full technical details.</p>
+
+            <div class="filter-controls" role="group" aria-label="Filter scooters by category">
+                <button type="button" class="filter-btn active" data-filter="all">All Models (15)</button>
+                <button type="button" class="filter-btn" data-filter="Commuter">Urban Commuter</button>
+                <button type="button" class="filter-btn" data-filter="Long-Range">Long-Range</button>
+                <button type="button" class="filter-btn" data-filter="Off-Road">All-Terrain / Off-Road</button>
+            </div>
+
+            <div id="scooters-container" class="scooters-grid">
+                <p>Loading electric scooter catalog...</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Top Recommended Bike Lanes (Ciclovías) in Santiago</h2>
+            <div class="home-info-grid">
+                <article class="ride-item">
+                    <h3>Ciclovía Andrés Bello / Costanera</h3>
+                    <p><strong>Distance:</strong> 7.5 km (Providencia &rarr; Vitacura)</p>
+                    <p>Flat, wide paved path running parallel to the Mapocho River. Ideal for entry-level and commuter scooters.</p>
+                </article>
+                <article class="ride-item">
+                    <h3>Ciclovía Parque Bustamante – Pocuro</h3>
+                    <p><strong>Distance:</strong> 6.2 km (Providencia &rarr; Ñuñoa)</p>
+                    <p>Shaded tree-lined route connecting major metro stations and neighborhood cafes with smooth asphalt.</p>
+                </article>
+            </div>
+        </section>
+
+        <dialog id="scooter-modal">
+            <button type="button" id="close-modal" class="close-modal" aria-label="Close modal">❌</button>
+            <div id="modal-content">
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" aria-label="Visita mi perfil de GitHub">
+                <img src="images/github-white-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="Visita mi perfil de LinkedIn">
+                <img src="images/linkedin-app-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Visita mi perfil de X">
+                <img src="images/x-social-media-white-icon.svg" alt="" width="30" height="30">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span>🎶 Thiago Almeida 🎶 Santiago, Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

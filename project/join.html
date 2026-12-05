@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Club - Santiago E-Scooter Riders</title>
+    <meta name="description" content="Join Santiago E-Scooter Riders! Discover top electric scooter models, safe bike-lane routes in Santiago, Chile, and upcoming community group rides.">
+    <meta name="author" content="Thiago Almeida">
+
+    <meta property="og:title" content="Santiago E-Scooter Riders - Urban Electric Mobility">
+    <meta property="og:description" content="Explore electric scooter reviews, bike-lane routes, and group rides in Santiago, Chile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thiagoalmeida001.github.io/wdd231/images/profile.jpg">
+    <meta property="og:url" content="https://thiagoalmeida001.github.io/wdd231/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Santiago E-Scooter Riders Logo" width="60" height="60">
+                <span>Santiago E-Scooter Riders</span>
+            </a>
+            <button id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+        <nav>
+            <ul class="navigation" id="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="models.html" >Models &amp; Routes</a></li>
+                <li><a href="join.html" class="active">Join the Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Join Santiago E-Scooter Riders</h1>
+        <p>Become part of Santiago's electric mobility community! Register below to join our weekly group rides, get maintenance tips, or request personalized advice before buying your first scooter.</p>
+
+        <div class="join-grid">
+            <section class="card">
+                <h2>Rider Membership &amp; Advice Form</h2>
+                <form action="thankyou.html" method="get" class="join-form">
+                    <label>First Name *
+                        <input type="text" name="firstName" required autocomplete="given-name" title="Enter your first name">
+                    </label>
+
+                    <label>Last Name *
+                        <input type="text" name="lastName" required autocomplete="family-name" title="Enter your last name">
+                    </label>
+
+                    <label>Email Address *
+                        <input type="email" name="email" required autocomplete="email" placeholder="rider@example.com" title="Enter a valid email address">
+                    </label>
+
+                    <label>Commune / Neighborhood in Santiago *
+                        <input type="text" name="commune" required placeholder="e.g., Providencia, Ñuñoa, Las Condes" title="Enter your commune in Santiago">
+                    </label>
+
+                    <label>Riding Experience Level *
+                        <select name="experience" required>
+                            <option value="" disabled selected>Select an option...</option>
+                            <option value="Beginner (Looking to buy my first scooter)">Beginner (Looking to buy my first scooter)</option>
+                            <option value="Commuter (I ride to work/school)">Commuter (I ride to work/school)</option>
+                            <option value="Enthusiast (Long-range & weekend rides)">Enthusiast (Long-range &amp; weekend rides)</option>
+                        </select>
+                    </label>
+
+                    <label>Current Scooter Model (Optional)
+                        <input type="text" name="scooterModel" placeholder="e.g., Xiaomi Pro 4, Segway G30, or None yet">
+                    </label>
+
+                    <label>Questions or Group Ride Interests
+                        <textarea name="comments" rows="4" placeholder="Tell us about your daily commute distance or ask for buying advice..."></textarea>
+                    </label>
+
+                    <input type="submit" value="Join the Community" class="submit-btn">
+                </form>
+            </section>
+
+            <aside class="card">
+                <h2>Santiago Safety &amp; Traffic Rules</h2>
+                <article class="ride-item">
+                    <h3>Chilean Traffic Law (Ley 21.088)</h3>
+                    <p>Electric scooters are classified as personal mobility cycles. Always ride on <strong>ciclovías</strong> (bike lanes) when available, or on the right side of the street. Sidewalk riding is prohibited.</p>
+                </article>
+                <article class="ride-item">
+                    <h3>Mandatory Safety Gear</h3>
+                    <p>A certified <strong>helmet</strong>, front white light, rear red light, and reflective elements are mandatory for riding in Santiago, especially during evening commutes.</p>
+                </article>
+                <article class="ride-item">
+                    <h3>Speed Limit</h3>
+                    <p>The maximum legal speed for e-scooters on bike lanes and city streets in Chile is <strong>25 km/h</strong>.</p>
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" aria-label="Visita mi perfil de GitHub">
+                <img src="images/github-white-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="Visita mi perfil de LinkedIn">
+                <img src="images/linkedin-app-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Visita mi perfil de X">
+                <img src="images/x-social-media-white-icon.svg" alt="" width="30" height="30">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span>🎶 Thiago Almeida 🎶 Santiago, Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

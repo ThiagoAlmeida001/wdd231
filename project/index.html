@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Santiago E-Scooter Riders</title>
+    <meta name="description" content="Join Santiago E-Scooter Riders! Discover top electric scooter models, safe bike-lane routes in Santiago, Chile, and upcoming community group rides.">
+    <meta name="author" content="Thiago Almeida">
+
+    <meta property="og:title" content="Santiago E-Scooter Riders - Urban Electric Mobility">
+    <meta property="og:description" content="Explore electric scooter reviews, bike-lane routes, and group rides in Santiago, Chile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thiagoalmeida001.github.io/wdd231/images/profile.jpg">
+    <meta property="og:url" content="https://thiagoalmeida001.github.io/wdd231/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Santiago E-Scooter Riders Logo" width="60" height="60">
+                <span>Santiago E-Scooter Riders</span>
+            </a>
+            <button id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+        <nav>
+            <ul class="navigation" id="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="models.html">Models &amp; Routes</a></li>
+                <li><a href="join.html">Join the Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <picture>
+                <source srcset="images/hero-large.webp" media="(min-width: 768px)">
+                <img src="images/hero-small.webp" alt="Electric scooter riders commuting along a Santiago bike lane with the Andes mountains" width="1200" height="500">
+            </picture>
+            <div class="hero-overlay">
+                <h1>Ride Smarter Through Santiago</h1>
+                <p>Connect with local riders, explore safe bike lanes, and find the best electric scooter for your daily commute.</p>
+                <a href="join.html" class="cta-button">Join the Community</a>
+            </div>
+        </section>
+
+        <p id="visit-message" class="visit-banner"></p>
+
+        <div class="home-info-grid">
+            <section class="card events-card">
+                <h2>Upcoming Group Rides &amp; Routes</h2>
+                <article class="ride-item">
+                    <h3>Sunday Morning Ciclovía Ride</h3>
+                    <p><strong>Route:</strong> Parque Bicentenario &rarr; Parque O'Higgins (15 km)</p>
+                    <p><strong>Date &amp; Time:</strong> Every Sunday at 9:30 AM</p>
+                    <p>Beginner-friendly pace along dedicated bike lanes. Helmet required.</p>
+                </article>
+                <article class="ride-item">
+                    <h3>Night Lights &amp; Safety Workshop</h3>
+                    <p><strong>Location:</strong> Plaza Baquedano Meeting Point</p>
+                    <p><strong>Date &amp; Time:</strong> Thursday at 7:30 PM</p>
+                    <p>Learn basic tire maintenance, brake tuning, and Chilean traffic laws (Ley de Convivencia Vial).</p>
+                </article>
+            </section>
+
+            <section class="card weather-card">
+                <h2>Santiago Riding Weather</h2>
+                <div id="weather-current" class="weather-now">
+                    <p>Loading current weather...</p>
+                </div>
+                <div id="weather-forecast" class="weather-forecast">
+                </div>
+            </section>
+        </div>
+
+        <section class="card spotlights-section">
+            <div class="section-header">
+                <h2>Featured Commuter E-Scooters</h2>
+                <a href="models.html" class="text-link">View All 15 Models &rarr;</a>
+            </div>
+            <div id="featured-scooters" class="spotlight-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" aria-label="Visita mi perfil de GitHub">
+                <img src="images/github-white-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="Visita mi perfil de LinkedIn">
+                <img src="images/linkedin-app-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Visita mi perfil de X">
+                <img src="images/x-social-media-white-icon.svg" alt="" width="30" height="30">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span>🎶 Thiago Almeida 🎶 Santiago, Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

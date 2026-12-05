@@ -1,0 +1,80 @@
+@media (min-width: 768px) {
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem 2rem;
+    }
+
+    .logo-link {
+        font-size: 1.25rem;
+    }
+
+    .logo-link img {
+        width: 70px;
+    }
+
+    #menu-toggle {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        margin-top: 0;
+        background-color: rgba(0, 0, 0, 0);
+        gap: 0.75rem;
+    }
+
+    .navigation li {
+        border-bottom: none;
+    }
+
+    .navigation a {
+        border-radius: 6px;
+        padding: 10px 16px;
+    }
+
+    .hero img {
+        height: 440px;
+    }
+
+    .hero-overlay {
+        bottom: 30px;
+        left: 30px;
+        right: auto;
+        max-width: 540px;
+        padding: 1.75rem;
+    }
+
+    .hero-overlay h1 {
+        font-size: 1.85rem;
+    }
+
+    .home-info-grid {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    .section-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .spotlight-grid,
+    .scooters-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .join-grid {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}

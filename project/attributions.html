@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attributions - Santiago E-Scooter Riders</title>
+    <meta name="description" content="Join Santiago E-Scooter Riders! Discover top electric scooter models, safe bike-lane routes in Santiago, Chile, and upcoming community group rides.">
+    <meta name="author" content="Thiago Almeida">
+
+    <meta property="og:title" content="Santiago E-Scooter Riders - Urban Electric Mobility">
+    <meta property="og:description" content="Explore electric scooter reviews, bike-lane routes, and group rides in Santiago, Chile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thiagoalmeida001.github.io/wdd231/images/profile.jpg">
+    <meta property="og:url" content="https://thiagoalmeida001.github.io/wdd231/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Santiago E-Scooter Riders Logo" width="60" height="60">
+                <span>Santiago E-Scooter Riders</span>
+            </a>
+            <button id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+        <nav>
+            <ul class="navigation" id="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="models.html">Models &amp; Routes</a></li>
+                <li><a href="join.html">Join the Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Resource Attributions</h1>
+            <p>All content, technical specifications, weather data, and visual assets used in <strong>Santiago E-Scooter Riders</strong> were sourced or created for educational purposes in WDD 231:</p>
+
+            <article class="ride-item">
+                <h2>Custom Logo &amp; Wireframes</h2>
+                <p>Original site logo featuring Santiago's Costanera Center, Andes mountains, and bike lane icon created by <strong>Thiago Almeida</strong>.</p>
+            </article>
+
+            <article class="ride-item">
+                <h2>Electric Scooter Specifications &amp; Images</h2>
+                <p>Product specifications (range, top speed, weight, motor power, and Chilean market pricing) and product photography referenced from official manufacturer catalogs and Wikimedia Commons:</p>
+                <ul>
+                    <li><strong>Xiaomi Electric Scooters:</strong> <a href="https://mi.com" target="_blank" rel="noopener">Xiaomi Chile Official Store</a></li>
+                    <li><strong>Segway-Ninebot Models:</strong> <a href="https://segway.com" target="_blank" rel="noopener">Segway Official Website</a></li>
+                    <li><strong>Dualtron &amp; Kaabo Models:</strong> <a href="https://minimotorsusa.com" target="_blank" rel="noopener">Minimotors</a> &amp; <a href="https://kaabo.com" target="_blank" rel="noopener">Kaabo Official</a></li>
+                    <li><strong>Hero &amp; Urban Mobility Photography:</strong> <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> &amp; <a href="https://wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA)</li>
+                </ul>
+            </article>
+
+            <article class="ride-item">
+                <h2>Weather Data API</h2>
+                <p>Live weather and 3-day forecast data for Santiago, Chile provided by <a href="https://openweathermap.org" target="_blank" rel="noopener">OpenWeatherMap API</a>.</p>
+            </article>
+
+            <article class="ride-item">
+                <h2>Traffic Regulations Reference</h2>
+                <p>Chilean micro-mobility safety guidelines and 25 km/h speed limit rules referenced from <a href="https://conaset.cl" target="_blank" rel="noopener">CONASET (Comisión Nacional de Seguridad de Tránsito - Ley 21.088)</a>.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" aria-label="Visita mi perfil de GitHub">
+                <img src="images/github-white-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="Visita mi perfil de LinkedIn">
+                <img src="images/linkedin-app-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Visita mi perfil de X">
+                <img src="images/x-social-media-white-icon.svg" alt="" width="30" height="30">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span>🎶 Thiago Almeida 🎶 Santiago, Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

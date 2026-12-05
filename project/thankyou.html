@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to - Santiago E-Scooter Riders</title>
+    <meta name="description" content="Join Santiago E-Scooter Riders! Discover top electric scooter models, safe bike-lane routes in Santiago, Chile, and upcoming community group rides.">
+    <meta name="author" content="Thiago Almeida">
+
+    <meta property="og:title" content="Santiago E-Scooter Riders - Urban Electric Mobility">
+    <meta property="og:description" content="Explore electric scooter reviews, bike-lane routes, and group rides in Santiago, Chile.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thiagoalmeida001.github.io/wdd231/images/profile.jpg">
+    <meta property="og:url" content="https://thiagoalmeida001.github.io/wdd231/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/thankyou.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Santiago E-Scooter Riders Logo" width="60" height="60">
+                <span>Santiago E-Scooter Riders</span>
+            </a>
+            <button id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+        <nav>
+            <ul class="navigation" id="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="models.html" >Models &amp; Routes</a></li>
+                <li><a href="join.html" >Join the Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Welcome to Santiago E-Scooter Riders!</h1>
+            <p>Thank you for registering with our community. We have received your details and will send you the upcoming group ride schedule soon.</p>
+
+            <div id="submission-summary" class="ride-item" style="background-color: var(--bg-color); padding: 1.25rem; border-radius: 8px; margin: 1rem 0; border-left: 4px solid var(--secondary-color);">
+            </div>
+
+            <a href="index.html" class="cta-button">Return to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank" aria-label="Visita mi perfil de GitHub">
+                <img src="images/github-white-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="Visita mi perfil de LinkedIn">
+                <img src="images/linkedin-app-icon.svg" alt="" width="30" height="30">
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Visita mi perfil de X">
+                <img src="images/x-social-media-white-icon.svg" alt="" width="30" height="30">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span>🎶 Thiago Almeida 🎶 Santiago, Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
